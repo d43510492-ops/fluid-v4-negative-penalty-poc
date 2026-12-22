@@ -17,4 +17,4 @@ A logic error in the `loan_repay_action` validator allows borrowers to repay min
 The issue stems from a lack of validation on the signed `repaymentAmount` during the closing branch, allowing a negative amount to satisfy the "correct amount" check vacuously.
 
 ---
-*Discovered by [Your Name]*
+*Discovered by Paul*
